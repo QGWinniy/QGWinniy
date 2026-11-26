@@ -2,11 +2,12 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:21262D&height=210&section=header&text=QGWinniy&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35" />
 </p> -->
 
-<!-- profile-art:start id=christinas-world -->
+<!-- profile-art:start id=wheat-field-with-cypresses -->
 <p align="center">
-  <a href="https://www.moma.org/collection/works/78455"><img src="https://www.moma.org/media/W1siZiIsIjE2NTQ1NyJdLFsicCIsImNvbnZlcnQiLCItcXVhbGl0eSA5MCAtcmVzaXplIDIwMDB4MjAwMFx1MDAzZSJdXQ.jpg?sha=64fb4feaaa506f2b" alt="Andrew Wyeth — Christina’s World (1948)" width="760" /></a>
-  <br /><em>Andrew Wyeth — Christina’s World (1948)</em> · <a href="https://www.moma.org/collection/works/78455">MoMA</a> · © Andrew Wyeth / Artists Rights Society (ARS), New York
+  <a href="https://www.metmuseum.org/art/collection/search/436535"><img src="https://images.metmuseum.org/CRDImages/ep/original/DP-42549-001.jpg" alt="Vincent van Gogh — Wheat Field with Cypresses (1889)" width="760" /></a>
+  <br /><em>Vincent van Gogh — Wheat Field with Cypresses (1889)</em> · <a href="https://www.metmuseum.org/art/collection/search/436535">The Metropolitan Museum of Art</a>
 </p>
+<!-- profile-art:history starry-night,christinas-world,wheat-field-with-cypresses -->
 <!-- profile-art:end -->
 
 
