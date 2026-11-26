@@ -2,12 +2,12 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:21262D&height=210&section=header&text=QGWinniy&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35" />
 </p> -->
 
-<!-- profile-art:start id=wheat-field-with-cypresses -->
+<!-- profile-art:start id=wind-from-the-sea -->
 <p align="center">
-  <a href="https://www.metmuseum.org/art/collection/search/436535"><img src="https://images.metmuseum.org/CRDImages/ep/original/DP-42549-001.jpg" alt="Vincent van Gogh — Wheat Field with Cypresses (1889)" width="760" /></a>
-  <br /><em>Vincent van Gogh — Wheat Field with Cypresses (1889)</em> · <a href="https://www.metmuseum.org/art/collection/search/436535">The Metropolitan Museum of Art</a>
+  <a href="https://www.nga.gov/artworks/143926-wind-sea"><img src="https://api.nga.gov/iiif/ffd3e8e9-6642-427b-aad5-ef69735b2204/full/1200,/0/default.jpg" alt="Andrew Wyeth — Wind from the Sea (1947)" width="760" /></a>
+  <br /><em>Andrew Wyeth — Wind from the Sea (1947)</em> · <a href="https://www.nga.gov/artworks/143926-wind-sea">National Gallery of Art</a> · © Andrew Wyeth
 </p>
-<!-- profile-art:history starry-night,christinas-world,wheat-field-with-cypresses -->
+<!-- profile-art:history starry-night,christinas-world,wheat-field-with-cypresses,wind-from-the-sea -->
 <!-- profile-art:end -->
 
 
