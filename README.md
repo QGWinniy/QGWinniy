@@ -2,12 +2,12 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:21262D&height=210&section=header&text=QGWinniy&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35" />
 </p> -->
 
-<!-- profile-art:start id=snow-flurries -->
+<!-- profile-art:start id=met-436525 -->
 <p align="center">
-  <a href="https://www.nga.gov/artworks/56385-snow-flurries"><img src="https://api.nga.gov/iiif/a820860a-419b-46e4-b474-e0769c96adf3/full/1200,/0/default.jpg" alt="Andrew Wyeth — Snow Flurries (1953)" width="760" /></a>
-  <br /><em>Andrew Wyeth — Snow Flurries (1953)</em> · <a href="https://www.nga.gov/artworks/56385-snow-flurries">National Gallery of Art</a> · © Andrew Wyeth
+  <a href="https://www.metmuseum.org/art/collection/search/436525"><img src="https://images.metmuseum.org/CRDImages/ep/original/DT7098.jpg" alt="Vincent van Gogh — Bouquet of Flowers in a Vase (1890)" width="760" /></a>
+  <br /><em>Vincent van Gogh — Bouquet of Flowers in a Vase (1890)</em> · <a href="https://www.metmuseum.org/art/collection/search/436525">The Metropolitan Museum of Art</a>
 </p>
-<!-- profile-art:history starry-night,christinas-world,wheat-field-with-cypresses,wind-from-the-sea,met-436524,snow-flurries -->
+<!-- profile-art:history starry-night,christinas-world,wheat-field-with-cypresses,wind-from-the-sea,met-436524,snow-flurries,met-436525 -->
 <!-- profile-art:end -->
 
 
