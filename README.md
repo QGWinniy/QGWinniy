@@ -2,12 +2,12 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:21262D&height=210&section=header&text=QGWinniy&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35" />
 </p> -->
 
-<!-- profile-art:start id=the-stall -->
+<!-- profile-art:start id=met-436526 -->
 <p align="center">
-  <a href="https://www.nga.gov/artworks/65685-stall"><img src="https://api.nga.gov/iiif/0f0f95b9-cfe2-461d-9be7-53b8d22b582b/full/1200,/0/default.jpg" alt="Andrew Wyeth — The Stall (1959)" width="760" /></a>
-  <br /><em>Andrew Wyeth — The Stall (1959)</em> · <a href="https://www.nga.gov/artworks/65685-stall">National Gallery of Art</a> · © Andrew Wyeth
+  <a href="https://www.metmuseum.org/art/collection/search/436526"><img src="https://images.metmuseum.org/CRDImages/ep/original/DP124808.jpg" alt="Vincent van Gogh — First Steps, after Millet (1890)" width="760" /></a>
+  <br /><em>Vincent van Gogh — First Steps, after Millet (1890)</em> · <a href="https://www.metmuseum.org/art/collection/search/436526">The Metropolitan Museum of Art</a>
 </p>
-<!-- profile-art:history starry-night,christinas-world,wheat-field-with-cypresses,wind-from-the-sea,met-436524,snow-flurries,met-436525,the-stall -->
+<!-- profile-art:history starry-night,christinas-world,wheat-field-with-cypresses,wind-from-the-sea,met-436524,snow-flurries,met-436525,the-stall,met-436526 -->
 <!-- profile-art:end -->
 
 
