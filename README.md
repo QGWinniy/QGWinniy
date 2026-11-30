@@ -2,12 +2,12 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:21262D&height=210&section=header&text=QGWinniy&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35" />
 </p> -->
 
-<!-- profile-art:start id=met-436531 -->
+<!-- profile-art:start id=met-436532 -->
 <p align="center">
-  <a href="https://www.metmuseum.org/art/collection/search/436531"><img src="https://images.metmuseum.org/CRDImages/ep/original/DT2163.jpg" alt="Vincent van Gogh — Peasant Woman Cooking by a Fireplace (1885)" width="760" /></a>
-  <br /><em>Vincent van Gogh — Peasant Woman Cooking by a Fireplace (1885)</em> · <a href="https://www.metmuseum.org/art/collection/search/436531">The Metropolitan Museum of Art</a>
+  <a href="https://www.metmuseum.org/art/collection/search/436532"><img src="https://images.metmuseum.org/CRDImages/ep/original/DT1502_cropped2.jpg" alt="Vincent van Gogh — Self-Portrait with a Straw Hat (obverse: The Potato Peeler) (1887)" width="760" /></a>
+  <br /><em>Vincent van Gogh — Self-Portrait with a Straw Hat (obverse: The Potato Peeler) (1887)</em> · <a href="https://www.metmuseum.org/art/collection/search/436532">The Metropolitan Museum of Art</a>
 </p>
-<!-- profile-art:history starry-night,christinas-world,wheat-field-with-cypresses,wind-from-the-sea,met-436524,snow-flurries,met-436525,the-stall,met-436526,met-436527,met-436528,met-436529,met-436530,met-436531 -->
+<!-- profile-art:history starry-night,christinas-world,wheat-field-with-cypresses,wind-from-the-sea,met-436524,snow-flurries,met-436525,the-stall,met-436526,met-436527,met-436528,met-436529,met-436530,met-436531,met-436532 -->
 <!-- profile-art:end -->
 
 
