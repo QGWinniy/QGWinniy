@@ -2,12 +2,12 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:21262D&height=210&section=header&text=QGWinniy&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35" />
 </p> -->
 
-<!-- profile-art:start id=met-438722 -->
+<!-- profile-art:start id=met-436536 -->
 <p align="center">
-  <a href="https://www.metmuseum.org/art/collection/search/438722"><img src="https://images.metmuseum.org/CRDImages/ep/original/DT1503.jpg" alt="Vincent van Gogh — The Potato Peeler (reverse: Self-Portrait with a Straw Hat) (1885)" width="760" /></a>
-  <br /><em>Vincent van Gogh — The Potato Peeler (reverse: Self-Portrait with a Straw Hat) (1885)</em> · <a href="https://www.metmuseum.org/art/collection/search/438722">The Metropolitan Museum of Art</a>
+  <a href="https://www.metmuseum.org/art/collection/search/436536"><img src="https://images.metmuseum.org/CRDImages/ep/original/DP-17161-001.jpg" alt="Vincent van Gogh — Women Picking Olives (1889)" width="760" /></a>
+  <br /><em>Vincent van Gogh — Women Picking Olives (1889)</em> · <a href="https://www.metmuseum.org/art/collection/search/436536">The Metropolitan Museum of Art</a>
 </p>
-<!-- profile-art:history starry-night,christinas-world,wheat-field-with-cypresses,wind-from-the-sea,met-436524,snow-flurries,met-436525,the-stall,met-436526,met-436527,met-436528,met-436529,met-436530,met-436531,met-436532,met-436533,met-436534,met-438722 -->
+<!-- profile-art:history starry-night,christinas-world,wheat-field-with-cypresses,wind-from-the-sea,met-436524,snow-flurries,met-436525,the-stall,met-436526,met-436527,met-436528,met-436529,met-436530,met-436531,met-436532,met-436533,met-436534,met-438722,met-436536 -->
 <!-- profile-art:end -->
 
 
